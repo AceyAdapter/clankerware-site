@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140" width="160" height="140">
+<title>Clankerware — mechanical C</title>
+<g transform="translate(14 16)">
+<g transform="rotate(-8 55 52)">
+<path fill="#FF602A" fill-rule="evenodd" d="M23 0H81L96 15V49H80V41H41L34 48V62L41 69H60V60H77V69H96V90L81 105H23L0 82V23Z"/>
+<rect x="24" y="9" width="64" height="25" rx="11" fill="#18181D"/>
+<rect x="44" y="13" width="10" height="17" rx="5" fill="#FFF4DC"/>
+<rect x="67" y="13" width="10" height="17" rx="5" fill="#FFF4DC"/>
+<path fill="#FFF4DC" fill-rule="evenodd" d="M102 52L126 35L119 51L134 54L105 71L112 56Z"/>
+</g>
+</g>
+</svg>

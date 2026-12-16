@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1244 216" width="1244" height="216">
+<title>Clankerware</title>
+<g transform="translate(26 29) scale(1.45)">
+<g transform="rotate(-8 55 52)">
+<path fill="#FF602A" fill-rule="evenodd" d="M23 0H81L96 15V49H80V41H41L34 48V62L41 69H60V60H77V69H96V90L81 105H23L0 82V23Z"/>
+<rect x="24" y="9" width="64" height="25" rx="11" fill="#18181D"/>
+<rect x="44" y="13" width="10" height="17" rx="5" fill="#FFF4DC"/>
+<rect x="67" y="13" width="10" height="17" rx="5" fill="#FFF4DC"/>
+<path fill="#FFF4DC" fill-rule="evenodd" d="M102 52L126 35L119 51L134 54L105 71L112 56Z"/>
+</g>
+</g>
+<g transform="translate(262 58)">
+<g transform="translate(4.2780000000000005 0) skewX(-7)">
+<g transform="translate(8 0)">
+<path fill="#FFF4DC" fill-rule="evenodd" d="M17 0H73V18L65 26H32L27 31V69L32 74H73V100H17L0 83V17Z"/>
+</g>
+<g transform="translate(89 0)">
+<path fill="#FFF4DC" fill-rule="evenodd" d="M0 0H27V74H65L60 100H0Z"/>
+</g>
+<g transform="translate(156 0)">
+<path fill="#FFF4DC" fill-rule="evenodd" d="M0 100L18 15L33 0H66L87 100H59L56 81H31L28 100ZM35 59H52L44 21Z"/>
+</g>
+<g transform="translate(250 0)">
+<path fill="#FFF4DC" fill-rule="evenodd" d="M0 0H26L56 49V0H82V100H56L26 51V100H0Z"/>
+</g>
+<g transform="translate(340 0)">
+<path fill="#FFF4DC" fill-rule="evenodd" d="M0 0H27V38H33L52 0H82L55 49L82 100H51L33 63H27V100H0Z"/>
+</g>
+<g transform="translate(429 0)">
+<path fill="#FFF4DC" fill-rule="evenodd" d="M0 0H71V17L64 24H27V39H64V60H27V76H71V100H0Z"/>
+</g>
+<g transform="translate(508 0)">
+<path fill="#FFF4DC" fill-rule="evenodd" d="M0 0H62L78 16V51L63 66L81 100H51L36 70H27V100H0ZM27 23V47H46L51 42V28L46 23Z"/>
+</g>
+<g transform="translate(592 0)">
+<path fill="#FFF4DC" fill-rule="evenodd" d="M0 0H27L33 61L46 14H71L84 61L90 0H117L102 100H73L58.5 55L44 100H15Z"/>
+</g>
+<g transform="translate(700 0)">
+<path fill="#FFF4DC" fill-rule="evenodd" d="M0 100L18 15L33 0H66L87 100H59L56 81H31L28 100ZM35 59H52L44 21Z"/>
+</g>
+<g transform="translate(794 0)">
+<path fill="#FFF4DC" fill-rule="evenodd" d="M0 0H62L78 16V51L63 66L81 100H51L36 70H27V100H0ZM27 23V47H46L51 42V28L46 23Z"/>
+</g>
+<g transform="translate(882 0)">
+<path fill="#FFF4DC" fill-rule="evenodd" d="M0 0H71V17L64 24H27V39H64V60H27V76H71V100H0Z"/>
+</g>
+</g>
+</g>
+</svg>
